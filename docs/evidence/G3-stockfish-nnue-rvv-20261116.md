@@ -2,7 +2,7 @@
 
 **日期**：2026-11-16
 **上游**：`official-stockfish/Stockfish` @ `5d03b6e578a5eedc822e4563bdbb89e762fc2a59`
-**真机**：SpacemiT K3 / Bianbu，`riscv64`，8 核 16 GB，g++ 15.2.0
+**真机**：SpacemiT K3 / <distro>，`riscv64`，8 核 16 GB，g++ 15.2.0
 **NNUE**：`nn-bddd9d57eb87.nnue`（138 MB，sha256 前 12 位与文件名一致）
 
 ## 1. 结论

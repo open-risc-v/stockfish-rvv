@@ -3,7 +3,7 @@
 #
 # 为什么不用容器：stockfish 的 RVV 代码用了较新的 intrinsic（vnclipu 等），
 # GCC 13.3 的 riscv_vector.h 只有 masked 形式，编不过；镜像里也只有 g++-13。
-# 真机 Bianbu 的 g++ 15.2 可以编。
+# 真机 <distro> 的 g++ 15.2 可以编。
 #
 # 为什么两侧都带 -march=rv64gcv：上游只有 ARCH=riscv64-rva23 才开 -DUSE_RVV，
 # 而它同时加 zba/zbb/zbs/zicbop/zicond，直接对比会差多个变量。
