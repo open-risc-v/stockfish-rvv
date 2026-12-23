@@ -21,7 +21,7 @@ inline void rvv_affine_transform(int32_t* output, const int8_t* weights, const i
             vuint16m2_t x16u = __riscv_vwaddu_vx_u16m2(x8, 0u, vl);
             vint16m2_t  x16  = __riscv_vreinterpret_v_u16m2_i16m2(x16u);
             vint32m4_t prod = __riscv_vwmul_vv_i32m4(w16, x16, vl);
-            acc = __riscv_vadd_vv_i32m4(acc, prod, vl);
+            acc = __riscv_vadd_vv_i32m4_tu(acc, acc, prod, vl);
             k += (int)vl;
         }
         vint32m1_t sum = __riscv_vredsum_vs_i32m4_i32m1(acc, __riscv_vmv_v_x_i32m1(0, 1), __riscv_vsetvlmax_e32m4());
